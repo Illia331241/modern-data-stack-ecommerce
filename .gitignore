@@ -1,7 +1,23 @@
+# Python
 venv/
+.venv/
 __pycache__/
 *.pyc
+
+# OS
 .DS_Store
+
+# dbt
 neobank_dbt/target/
 neobank_dbt/dbt_packages/
 neobank_dbt/logs/
+neobank_dbt/.user.yml
+
+# Airflow (якщо папка airflow лежить всередині проєкту)
+airflow/
+airflow.db
+*.log
+
+# Секрети та конфігурації (не заливаємо паролі!)
+profiles.yml
+.env
